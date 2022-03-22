@@ -1,5 +1,3 @@
-# Huawei Link protocol v2
-
 ## Services and commands
 
 Services from the Huawei Link protocol are different from the [services](#services) from Bluetooth GATT.
