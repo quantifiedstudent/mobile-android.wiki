@@ -1,5 +1,3 @@
-# Bluetooth GATT
-
 Most smartwatches, including the Huawei smartwatches, communicate over Bluetooth Low Energy (also known as BTLE).
 GATT is an acronym for the `Generic ATTribute Profile`, and it defines the way that two Bluetooth Low Energy devices transfer data back and forth using concepts called Services and Characteristics.
 Bluetooth Low Energy is independent of classic Bluetooth and has no compatibility, but BR/EDR and LE can coexist.
