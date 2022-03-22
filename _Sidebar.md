@@ -1,4 +1,4 @@
-1. [Context](https://github.com/quantified-student/smartwatch-mobile-android/wiki/Context)
+1. [Home](https://github.com/quantified-student/smartwatch-mobile-android/wiki/Home)
 2. [Bluetooth GATT](https://github.com/quantified-student/smartwatch-mobile-android/wiki/Bluetooth-GATT)
 3. [Huawei Link protocol v2](https://github.com/quantified-student/smartwatch-mobile-android/wiki/Huawei-Link-protocol-v2)
     1. [Services and commands](https://github.com/quantified-student/smartwatch-mobile-android/wiki/Huawei-Link-protocol-v2#services-and-commands)
