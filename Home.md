@@ -1,5 +1,10 @@
 This page serves as the home page for the wiki and shows the context, conclusion and sources of the research.
 
+Currently, the wiki contains the following pages:
+
+- [Bluetooth GATT](https://github.com/quantified-student/smartwatch-mobile-android/wiki/Bluetooth-GATT)
+- [Huawei Link protocol v2](https://github.com/quantified-student/smartwatch-mobile-android/wiki/Huawei-Link-protocol-v2)
+
 # Context
 
 Quantified Student (QS for short) Watch is a component of the Quantified Student system. The project
@@ -10,11 +15,6 @@ To achieve said goal, it is required to have proper communication with a compati
 This communication may be used to gather, among other things, stress and fitness data from students.
 
 This wiki contains, among other things, the results of the reverse engineering process of the Huawei Band 6 and the Huawei Health mobile application, which consists of the Huawei Link protocol v2.
-
-Currently, the wiki contains these two pages:
-
-- [Bluetooth GATT](https://github.com/quantified-student/smartwatch-mobile-android/wiki/Bluetooth-GATT)
-- [Huawei Link protocol v2](https://github.com/quantified-student/smartwatch-mobile-android/wiki/Huawei-Link-protocol-v2)
 
 # Conclusion
 
