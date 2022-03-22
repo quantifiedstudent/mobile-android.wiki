@@ -137,8 +137,6 @@ This step starts with the Bluetooth link parameter request packet.
 This packet is sent from the client (e.g., mobile application) to the peripheral (smartwatch).
 The packet itself does not contain any specific data, only empty TLV's, which tell the peripheral what data to send in return.
 
-#### Request packet
-
 | #   | Tag  | Field               | Value type | Length (bytes) |
 | --- | ---- | ------------------- | ---------- | -------------- |
 | 1   | 0x01 | Protocol version    |            | 0              |
@@ -153,8 +151,6 @@ In this case, the client requests the protocol version, maximum frame size, maxi
 
 After sending the Bluetooth to link parameter negotiation packet, the peripheral responds with the requested data, including its authentication version and [cryptographic nonce](#definitions-acronyms-and-abbreviations).
 The authentication version and cryptographic nonce are used in the [next stage of the handshake](#challenge-response-authentication) for computing the digest challenge.
-
-#### Response packet
 
 | #   | Tag  | Field               | Value type       | Length (bytes) |
 | --- | ---- | ------------------- | ---------------- | -------------- |
@@ -228,8 +224,6 @@ fun generateNonce(): ByteArray {
 }
 ```
 
-#### Request packet
-
 | #   | Tag  | Field            | Value type       | Length (bytes) |
 | --- | ---- | ---------------- | ---------------- | -------------- |
 | 1   | 0x01 | Digest challenge | byte[]           | 32             |
@@ -241,8 +235,6 @@ After computing the digest challenge and client nonce, the authentication initia
 
 After sending the authentication challenge packet to the peripheral, the peripheral sends a digest response packet.
 The response packet contains only the digest response, calculated by the peripheral using the given digest challenge and client nonce.
-
-#### Response packet
 
 | #   | Tag  | Field           | Value type | Length (bytes) |
 | --- | ---- | --------------- | ---------- | -------------- |
@@ -273,8 +265,6 @@ The third step of the handshake is the bonding parameter negotiation.
 This step starts with the bonding parameter request packet.
 This packet sets necessary bond parameters such as the client MAC address and to gain the required information to synchronize the client and peripheral.
 
-#### Request packet
-
 | #   | Tag  | Field                   | Value type | Length (bytes) |
 | --- | ---- | ----------------------- | ---------- | -------------- |
 | 1   | 0x01 | Status                  |            | 0              |
@@ -288,8 +278,6 @@ This packet sets necessary bond parameters such as the client MAC address and to
 
 The client serial is the hardware serial number and is usually retrieved by using the `Build.getSerial()` method from the [Android SDK](https://developer.android.com/reference/android/os/Build#getSerial()).
 In case the hardware serial number is not available, the first 6 characters of the [MAC address](#definitions-acronyms-and-abbreviations) will also suffice.
-
-#### Response packet
 
 | #   | Tag  | Field                   | Value type | Length (bytes) |
 | --- | ---- | ----------------------- | ---------- | -------------- |
@@ -399,8 +387,6 @@ fun createBondingKey(macAddress: String, key: ByteArray, iv: ByteArray): ByteArr
 }
 ```
 
-#### Request packet
-
 | #   | Tag  | Field                 | Value type | Length (bytes) |
 | --- | ---- | --------------------- | ---------- | -------------- |
 | 1   | 0x01 | Bond request          |            | 0              |
@@ -413,8 +399,6 @@ fun createBondingKey(macAddress: String, key: ByteArray, iv: ByteArray): ByteArr
 An optional client name can be passed to the packet, which is shown on the peripheral bonding confirmation prompt.
 
 *An example of the bonding request packet: `5a 00 53 00 01 0e 01 00 03 01 00 05 06 4d 7a 41 30 4e 30 06 20 68 40 0f c7 d3 8a 93 9b 24 a3 1f f3 e5 33 86 53 28 87 31 69 f3 79 ab 04 23 56 61 96 32 72 9a cd 07 10 59 e7 6b ed 88 55 23 00 41 30 b5 7b 4f b0 4a 72 09 0d 4d 69 20 31 30 20 4c 69 74 65 20 35 47 36 54`*
-
-#### Response packet
 
 After the bond request is received on the peripheral, the peripheral returns the bond status indicating whether the bonding was successful.
 
