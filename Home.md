@@ -24,6 +24,10 @@ Quantified Student about Bluetooth GATT and the Huawei Link protocol to communic
 This document can also be used to analyze different smartwatches, because it is likely that
 this exact protocol or a similar version of it is used in several other smartwatches.
 
+# Advice
+
+The elaboration of the Huawei Link protocol shows that controllable communication with Huawei peripherals is possible. Thus, the current advice is to continue by exploring the Huawei protocol. This consists of finding out which services and commands exist, most importantly the heartrate and stress metrics. To help in this effort, please refer to the [device config service (1)](https://github.com/quantified-student/smartwatch-mobile-android/wiki/Huawei-Link-protocol-v2#device-config), command 2 and 3.
+
 # Sources
 
 - Introduction to Bluetooth Low Energy. (2014, March 20). Adafruit Learning System. Retrieved March 15, 2022, from https://learn.adafruit.com/introduction-to-bluetooth-low-energy/gatt
