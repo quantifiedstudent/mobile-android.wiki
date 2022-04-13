@@ -24,11 +24,11 @@ This wiki contains, among other things, the results of the reverse engineering p
 
 # Conclusion
 
-This document contributes to the development of the Quantified Student Watch project by informing the team at
+This wiki contributes to the development of the Quantified Student Watch project by informing the team at
 Quantified Student about Bluetooth GATT and the Huawei Link protocol to communicate with and compatible Huawei peripheral.
 
-This document can also be used to analyze different smartwatches, because it is likely that
-this exact protocol or a similar version of it is used in several other smartwatches.
+This wiki can also be used to analyze different smartwatches, because it is likely that
+this exact protocol or a similar version of it is used in several other Huawei smartwatches.
 
 # Advice
 
