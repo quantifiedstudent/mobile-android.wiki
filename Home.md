@@ -1,9 +1,5 @@
 This page serves as the home page for the wiki and shows the context, conclusion and sources of the research.
 
-Currently, the wiki contains the following pages:
-
-- [Bluetooth GATT](https://github.com/quantified-student/smartwatch-mobile-android/wiki/Bluetooth-GATT)
-- [Huawei Link protocol v2](https://github.com/quantified-student/smartwatch-mobile-android/wiki/Huawei-Link-protocol-v2)
 
 # Context
 
@@ -15,6 +11,16 @@ To achieve said goal, it is required to have proper communication with a compati
 This communication may be used to gather, among other things, stress and fitness data from students.
 
 This wiki contains, among other things, the results of the reverse engineering process of the Huawei Band 6 and the Huawei Health mobile application, which consists of the Huawei Link protocol v2.
+
+# Contents
+
+1. [Home](https://github.com/quantified-student/smartwatch-mobile-android/wiki/Home)
+2. [Bluetooth GATT](https://github.com/quantified-student/smartwatch-mobile-android/wiki/Bluetooth-GATT)
+3. [Huawei Link protocol v2](https://github.com/quantified-student/smartwatch-mobile-android/wiki/Huawei-Link-protocol-v2)
+    1. [Services and commands](https://github.com/quantified-student/smartwatch-mobile-android/wiki/Huawei-Link-protocol-v2#services-and-commands)
+    2. [Packet structure](https://github.com/quantified-student/smartwatch-mobile-android/wiki/Huawei-Link-protocol-v2#packet-structure)
+    3. [Device config](https://github.com/quantified-student/smartwatch-mobile-android/wiki/Huawei-Link-protocol-v2#device-config)
+
 
 # Conclusion
 
