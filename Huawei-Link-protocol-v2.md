@@ -36,7 +36,7 @@ A command is made up of three components: the service id, command id and one or 
 | #   | Field  | Field       | Value type    | Length (bytes) |
 | --- | ------ | ----------- | ------------- | -------------- |
 | 1   | SS     | Service ID  | byte          | 1              |
-| 2   | CC     | Command ID  | byte          | 2              |
+| 2   | CC     | Command ID  | byte          | 1              |
 | 3   | TLV*n* | [TLV](#tlv) | [TLV[]](#tlv) | >= 2           |
 
 `SS CC TLV1 TLV2 TLV3 TLV...`
